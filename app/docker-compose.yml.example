@@ -1,0 +1,9 @@
+services:
+  web:
+    image: cr.yandex/${REGISTRY_ID}/final-app:latest
+    container_name: final_app
+    ports:
+      - "80:5000"
+    env_file:
+      - .env
+    restart: unless-stopped
