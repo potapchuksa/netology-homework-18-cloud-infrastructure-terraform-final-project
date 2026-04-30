@@ -28,6 +28,7 @@ output "mysql_user" {
 }
 
 output "mysql_password" {
-  value = var.mysql_password
+  value = data.yandex_lockbox_secret_version.db_password_from_lockbox.entries[0].text_value
   sensitive = true
+  depends_on = [data.yandex_lockbox_secret_version.db_password_from_lockbox]
 }

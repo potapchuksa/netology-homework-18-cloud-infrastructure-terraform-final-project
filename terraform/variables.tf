@@ -127,10 +127,10 @@ variable "mysql_user" {
   type = string
 }
 
-variable "mysql_password" {
-  type = string
-  sensitive = true
-}
+#variable "mysql_password" {
+#  type = string
+#  sensitive = true
+#}
 
 variable "mysql_db_name" {
   type = string
